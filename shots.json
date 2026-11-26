@@ -1,0 +1,38 @@
+[
+  {
+    "file": "1-overview.jpg",
+    "path": "#/",
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    },
+    "description": "November overview: initial totals, category spending and two-month trend."
+  },
+  {
+    "file": "2-budget.png",
+    "path": "#/budget",
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    },
+    "description": "November budget: initial limits, Food and Other over-budget warnings."
+  },
+  {
+    "file": "3-expenses.png",
+    "path": "#/expenses",
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    },
+    "description": "November expenses: all categories, empty search, expense entry button visible."
+  },
+  {
+    "file": "4-goals-phone.png",
+    "path": "#/goals",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "description": "Phone savings goals: initial balances and completed laptop goal; scroll to review all cards."
+  }
+]

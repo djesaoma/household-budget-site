@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+ <meta charset="utf-8"/>
+ <meta name="viewport" content="width=device-width, initial-scale=1"/>
+ <meta name="theme-color" content="#0F172A"/>
+ <meta name="color-scheme" content="dark"/>
+ <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'none'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'"/>
+ <meta name="description" content="Hearth is a quiet place to plan the Alder household’s budget, follow everyday spending, and save for what matters. Private, local, and entirely static."/>
+ <title>Hearth · Household budget</title>
+ <link rel="icon" type="image/svg+xml" href="icon.svg"/>
+ <link rel="stylesheet" href="style.css"/>
+ <script type="module" src="main.js"></script>
+</head>
+<body>
+ <a class="skip-link" href="#main">Skip to main content</a>
+ <div id="app"></div>
+ <p id="storage-warning" class="storage-warning" role="alert" hidden>Browser storage is unavailable or saved data could not be read. You can keep planning, but changes may not survive a reload.</p>
+ <dialog id="expense-dialog" aria-labelledby="expense-title" aria-describedby="expense-intro"></dialog>
+ <div id="toast" class="toast" hidden></div>
+ <div id="status" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div>
+ <noscript>Hearth needs JavaScript to calculate your household budget. Enable JavaScript and reload this local page.</noscript>
+</body>
+</html>
